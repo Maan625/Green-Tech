@@ -1,0 +1,103 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+
+}
+
+.Notre_équipe {
+    text-align: center;
+    margin-top: 2rem;
+    margin-left: 4rem;
+    margin-right: 4rem;
+
+}
+
+.equipe_title {
+    text-align: center;
+    margin-top: 1rem;
+    color: $primary;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-left: 2rem;
+    // background-color: $secondary;
+    // opacity: calc(.9);
+    display: inline-block;
+    // border-radius: 20px;
+
+
+
+    //  width: 300px;
+    padding: 10px;
+
+
+}
+
+.equipe {
+    text-align: center;
+    margin-top: 60px;
+
+}
+
+.image_equipe {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s .2s ease-in-out;
+
+}
+
+.image_equipe:hover {
+    transform: rotate(360deg);
+    filter: drop-shadow(0 0 10px $secondary);
+}
+
+.button_equipe {
+    background-color: $secondary;
+    color: $primary;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.button_equipe:hover {
+    background-color: $white;
+}
+
+.card-equipe {
+    background-color: $secondary;
+    padding: 1.7rem;
+    // margin: 30px;
+    border-radius: 20px;
+    // opacity: calc(.8);
+}
+
+
+
+
+.icon_equipe {
+    color: $white;
+}
+
+.icon_equipe:hover {
+    transform: scale(1.2);
+    color: $secondary;
+}
+
+.equipe {
+    //  background-color: $secondary;
+    background-image: url(../img/background\ equipe.avif);
+    padding-bottom: 50px;
+    background-repeat: none;
+    background-size: cover;
+    background-position: center;
+
+
+}

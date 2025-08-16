@@ -1,0 +1,15 @@
+.why-us i {
+    color: #198754;
+    margin-right: 8px;
+  }
+  .service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .service-card:hover {
+    transform: scale(1.10);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 1.15);
+  }
+  .headmarge {
+    margin-top: 100px;
+ }

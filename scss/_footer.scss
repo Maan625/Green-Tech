@@ -1,0 +1,44 @@
+.menu {
+    color: $secondary;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+ul {
+    list-style-type: none;
+}
+
+.menu_icon {
+    color: $white;
+    text-decoration: none;
+
+}
+
+.info {
+    color: $secondary;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background-color: $primary;
+    padding: 20px;
+
+}
+
+.footer_title {
+    color: $secondary;
+    font-weight: bold;
+}
+
+.menu:hover {
+    color: $white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.info:hover {
+    color: $white;
+    text-decoration: none;
+    font-weight: bold;
+}
