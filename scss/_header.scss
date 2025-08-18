@@ -2,9 +2,11 @@
     //   font-size: 20px;
       border-radius: 20px;
       padding: 10px;
+      color: $primary;
+    
   }
 
-.nav-link:hover {
+.nav-link:hover { 
       color: $white;
       background-color: $primary;
  }
